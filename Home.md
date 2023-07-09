@@ -6,6 +6,8 @@ Este es el Data set seleccionado para trabajar:
 
 Distribución: el Data set esta conformado por los siguientes datos y tipos de datos...
 
+![Captura de pantalla 2023-07-09 a la(s) 2 33 43 p  m](https://github.com/dimas507/TopicosAvanzadosAnalisisDatos/assets/99894182/1cebc231-56fc-4071-981a-3e6337bc96df)
+
 Date                                             object
 Engine Status RM                                 object
 Conveyor A Status                                object
